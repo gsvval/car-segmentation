@@ -1,0 +1,5 @@
+﻿outs:
+- md5: 98ea62c5916c92af417dc69d39043df7
+  size: 20374
+  hash: md5
+  path: labels.json

@@ -1,0 +1,6 @@
+﻿outs:
+- md5: d6b0c75c6c0cd77633a191237afa06a5.dir
+  size: 192186
+  nfiles: 200
+  hash: md5
+  path: masks

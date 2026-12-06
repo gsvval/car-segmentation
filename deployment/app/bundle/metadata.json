@@ -1,0 +1,55 @@
+{
+  "model_name": "Pretrained U-Net ResNet18 (256)",
+  "task": "semantic_segmentation",
+  "format": "INT8",
+  "model_file": "model.onnx",
+  "sha256": "5441385e5c9f8841c54dffe60ab8991a66fd2fd7c4807e375da52e6dfc131bf7",
+  "image_size": 256,
+  "input_name": "image",
+  "output_name": "logits",
+  "input_shape": [
+    1,
+    3,
+    256,
+    256
+  ],
+  "num_classes": 2,
+  "classes": {
+    "0": "background",
+    "1": "car"
+  },
+  "normalization": {
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "dataset": "COCO 2017",
+  "dataset_version": "dataset-v2",
+  "dataset_commit": "4e86e9b2c9aea4576a7145af6e29ea5b2cf36cba",
+  "dataset_size": 400,
+  "mlflow_run_id": "a2f65280aa214833baa01822c74d3cd9",
+  "best_epoch": 26,
+  "validation_metrics": {
+    "accuracy": 0.9550387064615862,
+    "precision": 0.7128837607357122,
+    "recall": 0.5971499479625113,
+    "iou": 0.48137685432084315,
+    "dice": 0.6499046517660582
+  },
+  "test_metrics": {
+    "accuracy": 0.9614705403645809,
+    "precision": 0.5481029641960551,
+    "recall": 0.5283965698955322,
+    "iou": 0.3680539913740451,
+    "dice": 0.5380693944752565
+  },
+  "model_size_mib": 12.730931282043457,
+  "latency_ms": 48.987741667466864
+}
